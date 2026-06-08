@@ -25,7 +25,9 @@ export default function Insights() {
       <div className="flex items-start justify-between mb-10">
         <div>
           <p className="overline mb-3">Insights</p>
-          <h1 className="font-display text-3xl tracking-tight font-medium">Campaign performance</h1>
+          <h1 className="font-display text-3xl tracking-tighter font-medium">
+            Campaign <span className="font-serif-editorial font-normal">performance</span>
+          </h1>
           <p className="text-sm text-muted-foreground mt-2">All sent campaigns and their metrics.</p>
         </div>
         <Link

@@ -70,7 +70,9 @@ export default function Subscribers() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
         <div>
           <p className="overline mb-2">Audience</p>
-          <h1 className="font-display text-3xl tracking-tight font-medium">Subscribers</h1>
+          <h1 className="font-display text-3xl tracking-tighter font-medium">
+            <span className="font-serif-editorial font-normal">Your</span> subscribers
+          </h1>
           <p className="text-sm text-muted-foreground mt-2">{subs.length} total</p>
         </div>
         <div className="flex gap-2">

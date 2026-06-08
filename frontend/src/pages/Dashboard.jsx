@@ -26,7 +26,9 @@ export default function Dashboard() {
       <div className="flex items-start justify-between gap-4 mb-10">
         <div>
           <p className="overline mb-3">Studio</p>
-          <h1 className="font-display text-3xl sm:text-4xl tracking-tight font-medium">Welcome back.</h1>
+          <h1 className="font-display text-3xl sm:text-4xl tracking-tighter font-medium">
+            Welcome <span className="font-serif-editorial font-normal">back</span>.
+          </h1>
           <p className="text-sm text-muted-foreground mt-2">Your newsletter at a glance.</p>
         </div>
         <Link

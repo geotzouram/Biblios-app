@@ -27,10 +27,15 @@ export default function Sidebar() {
           <div className="h-7 w-7 rounded-md bg-foreground text-background flex items-center justify-center">
             <Mail className="h-4 w-4" />
           </div>
-          <span className="font-display font-medium tracking-tight text-base">Newsletter OS</span>
+          <span className="font-display font-medium tracking-tight text-base">
+            Newsletter<span className="font-serif-editorial">os</span>
+          </span>
         </div>
         {user && (
-          <p className="overline mt-4 truncate">{user.newsletter_name}</p>
+          <p className="mt-5 text-sm font-display tracking-tight truncate">{user.newsletter_name}</p>
+        )}
+        {user && (
+          <p className="overline mt-1">Studio</p>
         )}
       </div>
 

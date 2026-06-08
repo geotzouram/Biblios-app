@@ -50,8 +50,10 @@ export default function Settings() {
   return (
     <div className="p-6 lg:p-10 max-w-3xl">
       <p className="overline mb-3">Settings</p>
-      <h1 className="font-display text-3xl tracking-tight font-medium">Newsletter</h1>
-      <p className="text-sm text-muted-foreground mt-2">Configure your public-facing newsletter and monetization.</p>
+      <h1 className="font-display text-3xl tracking-tighter font-medium">
+        Your <span className="font-serif-editorial font-normal">newsletter</span>
+      </h1>
+      <p className="text-sm text-muted-foreground mt-2">Configure your public-facing page and monetization.</p>
 
       <form onSubmit={save} className="mt-10 space-y-10">
         {/* Public page link */}
